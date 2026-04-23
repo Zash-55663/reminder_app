@@ -5,7 +5,6 @@ import 'package:reminder_app/view/splash/splash_screen.dart';
 
 void main() {
   runApp(
-    // 3. Wrap the app here
     ChangeNotifierProvider(
       create: (context) => ReminderProvider(),
       child: const MyApp(),

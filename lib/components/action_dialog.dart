@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:reminder_app/model/reminder_model/reminder_model.dart';
 import 'package:reminder_app/provider/reminder_provider/reminder_provider.dart';
+import 'package:reminder_app/view/reminder_edit/reminder_edit_screen.dart';
 
 class ActionDialog {
   void showActionDialog(BuildContext context, ReminderModel task) {
@@ -23,10 +24,16 @@ class ActionDialog {
               },
               child: const Text("DELETE", style: TextStyle(color: Colors.red)),
             ),
-            // Edit Option
             TextButton(
               onPressed: () {
                 Navigator.pop(context);
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (context) =>
+                        ReminderEditScreen(existingReminder: task),
+                  ),
+                );
               },
               child: const Text("EDIT"),
             ),
