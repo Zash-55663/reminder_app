@@ -46,7 +46,7 @@ class _SplashScreenState extends State<SplashScreen>
         child: RotationTransition(
           turns: _animationController,
           child: Image.asset(
-            'assets/icons/splash/noun-alarm-clock-291.png',
+            'assets/icons/phone_launcher/reminder.png',
             width: 100,
             height: 100,
           ),
